@@ -4,7 +4,8 @@
     "builder": "RAILPACK",
     "watchPatterns": [
       "/artifacts/discord-bot/**"
-    ]
+    ],
+    "installCommand": "pnpm install --no-frozen-lockfile"
   },
   "deploy": {
     "runtime": "V2",
